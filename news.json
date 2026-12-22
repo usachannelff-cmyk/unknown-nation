@@ -1,73 +1,255 @@
 [
   {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Miami football has 'Playoff Marco' Cristobal energy. Look out, Utah - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWQyV2YzMmZOR1d6V0pJVHlRckNKMXk4TXl4MlZZSmFGMm1yMHI3eUgxWk8xUVRDM2lnQkRuQ2VyaFpKUmJmOEhHbFFJT2JqeVZ3a2R1WFFrUTBZX08wRkVvdmxiZkdITVUwS2I2cFlvVVYxV1JxeDNmaXZJbVpnTnB5RFlyRDJqRnhkc2ZmTWJndDZ5OHlOcUpmclhKZnNrWk5lR3hxdw?oc=5",
-    "published": "2026-12-22 09:31 UTC"
-  },
-  {
     "category": "India",
     "source": "Google News",
-    "title": "Crietor Group Sets Its Sights on South India, Opens New Avenues for Partnerships in Real Estate Development - TheWire.in",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3gzM0RnSDhkMGV5YlR3ZGY2c3Y1a3k0UkQxMDYycGJ1d2xPa0NkU0liR05MYlBkdXltYXRzMzRkY0lidExwX1VMNzY4SUFJM2RjSFdBTjN6bkI5eFVGbVlwN3dnZHBzd1ZaYllic2ludVdtRWdCMURSUldKcDhxTFEtc3NwZnFSRHhwQW5pTWtlU3JVa3gwM1pYS3V2UEYtT0J4NHhQQUNtNDVhUUZ0MmlTZE5SV0VFM0I2LXRFVkdZLWVxMWNUZG1sSUhET3l6elpUV0NfRXhYOEc4amfSAeMBQVVfeXFMTXc3cmQtdzFwbVRQMXdERzJLWnVQOFh3bzVKUWk4d1dpb2ZYNkJfTEg0RGIyRE1zTkZKSWVtRjBWRnJ6ZEpfRnFNeXZHVkw5OFhXX3ZiOTlXWUxkY01XdXNTM0F0V0Z2enEzUHJ5SkZrNWJuOW42SVRkTE1JOW9sX3Mtd3JJOWZNeHE3bVhQYWZEVzNBVG55aW9XVWlIbDdpS0dLYWxlZ1NsWGoyby1RS2I0VkhIV29oLTdNME0ycnJyX1Q2ZWNXSHExUGtQNXdCYTNuTEdZRVlCaE9HZmRfN0lBaXc?oc=5",
-    "published": "2026-12-22 09:26 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "A91 Partners invests Rs 250 crore in Bergner India to back expansion, manufacturing push - ET Retail",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcFVLbWVqbHJzbUJsc29LWVA4X0RialN0UzNYSWgyMkFTYWR4bFpsLUF6Z3FsbjRscWtQTlZXZ1FuTEhrbjJfSXV3SWticGIydkpDNkZERUE1eWNkNmJJS2x4djJRSUlRVHBHdWFTdzBrSGltWkdhOVBYZlpIZG5mYkVreUNqelJJYVFVY0J6RHhhYlE4RHF3Zmk5dHZ3MzZmb25qRlFwTHotRUFtN1ZfWk8weU5HZHRoMHk2V0NYTHhkMGxDbU9Yd29QZVJjYmNPblM5cTZSR1pxVjJ2Vm1Db25ING5nbzltV3FQRmtOc3FDY2VHenVvb1JKR3o1Yjk0SkN6T2JycElvbkEy0gGSAkFVX3lxTE0wV18wVGZMU2lmekFBNFNNTHR2Q04yU1RUbmdLVmctMmE3N1UzMm5LN3pqTGhJUG16SUtqUVdfZWtrT0JIQWRmdjZTcjh5TVJHelFsUUVxQ0JyX0VCbWxwMmFaYlV6dlk0YW4ySGVYblJ0ZklObEUyQnlwbVhuYXNTSkZyTVhYNE5KMUZQdlkyLXgxbFljSlhIajB1YXhYZ3ZTM04zM3JGTDh3ZmFlMVV0ZHdsakxXUVAweGpjM3N4TTQwTGhDSkx5VHM2VEpDYlluZkhnbHdaSC1XLWwzNDlCQWdZZFBJSGhiTjV6cmpyMWNxeTRnRWplX0dabm11SUVPMkRoaml2dFM1bFh5bEVWeEE?oc=5",
-    "published": "2026-12-22 09:22 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "A91 Partners invests ₹250 crore in Bergner India - ET Entrepreneur",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSEhxaVF3TDFKSUZfMkpGckppSFZ2M2xydVBaS3FwUUpJbW9oTVN0R0tiRmlVX3M5N0xvN1BQWDR1SjJpbXVkSU9RclV0ZzZSYzItZ2FGS3RQUEpyTkIyR3FOTGFQY0NmanoyTGtpMU8yUzZqVlVfUHNNOXB6WDBoS0dNR3l0ZHg4cmxXZEs3MHEweElLR2R4RF82Z3E1SEphTi1UWTBCX0lmNTF6aW8yVzJsdGtGekw1MjhIamFicHNDdzkwU2RiajBGLXJEWHJNZE41TFQ1ZUx0TUg2UVNJTk5VRzZ2czM5V2hrTXdxV3NiSWM3RFFmOdIBwgFBVV95cUxNWGxDTWpqbnFONVVBSHhRMnVhSHNKNXVaSXJPNkxheHp0Y3FvX1JxTHBuSFRqQUlmUmtBTGFWSjhKOWZ0X3pwVWVVMEgtSXFsbmNGNS1fR3UwOGwwWlhMYUJlZU05ajU4UUg5NXpjY2lWc2g4VXRLTDd3c3hiTlQ5c2JhZWNwRDZUMU1HX0p2Sy1xQzFJdlh3cTZQNEh4WEM4YTRub0wxd3ZhXy1sOWI5TFA4akxFN00wNHZhU3IzYlY2QQ?oc=5",
-    "published": "2026-12-22 09:15 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Rory McIlroy: Holywood golfer named BBC NI Sports Personality of the Year for 2026 - BBC",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeVRnV3pQZVhBSlBFdDNMNGc3cU9IekN6OWlhcjJiS1hVZVQxVFhweVoxcU9CNXVNbUZ5aDU2T3JnZ2NfRDVtWFVkZ0ZnZ3ZlNmxkd1FLYURmalY0OGg1cVE0d21fYnpMaGdWNnJOTzctYXhPd1Y5Y1NRaHBvYVhXMmd6Z2I3b2tZMG5GWW11VGp4TFh0dGFiYTBscklUUUVoN0s1VEtJNDBXX2FEbFFDUkVGc3lVSWpSU3RpSTF0U0lTVGRlWHNUa3NoSjRaa0Rrcnd6bkdjWlpqVUZtY0RiUVdETDR1ckhVV2FDRg?oc=5",
-    "published": "2026-12-22 09:13 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Singapore jails man who punched passenger for reclining seat on flight",
-    "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22 09:11 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "CCI examines complaint against Meta over WhatsApp shutting out competing AI chatbots - Telegraph India",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbGhoX2lmU2ZoYzlhaDBMUWNreTQ2OFNGQ1dLcTBNQy1yVTlWc1ZoZ05VZ25RYjN1RUJlTE1fVEdxcDVfN2liZ3Z3ZEhMTHF0Ykx5YzM4ZmI3cXluRWlTNHJEN1ZXUzJqNmlmVURrYk9IQmc4MHRkR1ZNWFhITmVZbUhIZGFXa1RmUzR2S2lESGtYTjVvSy1rUE5jb0JycWlQS3lSY0psZm5rRGFjZXpKdDUwMTZ1c252OURsei1lci0wOTRSRUVmWlYtalExa2I1dWhNd1pnTmNNdnFIT2I0bTFCVDdFd2FIN2dhQUs5ZFJVZEHSAfgBQVVfeXFMTkdrc0FHdzl1MGNoc2V2NmFQSTRocnlrdW1jSExqaEd5b18yTEVSX00zMzR2MFlMTTBXQmNYOFRRcFYxSmZNWEUtcFFIY0E1OGlYZndmaEMyS1V4YklreG5YQVVfQ19WMmdmVFRqbW5rV1gtWW0xVUhnQnR5NldoNXlDekdySnpxM3ZNSU5GbnFCdUNyVGNpM1YyTlFTVTV3bEZMMnlscXllNjRPMEp6cFZGZHc5YzMtWEVQNmNxM0JZYXdkWm92V0VDekZNaFNHMXJ5UUQyQ3lmNzZqWEx5QmRFNUtMeGtac0xqUTBzUmhhMFJiYkU1cFo?oc=5",
-    "published": "2026-12-22 09:05 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Notre Dame football looks healthy and dangerous, especially on defense - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0RrRm10alczdDFoa09pa2NWSjhvaEdncEw3c1pXbWVxV0twakpFSFVHaE1JRDN0NW05TndxMS1jcTFIZE4wSlMzRVdvVThwUHJXMmtMZm5SN1pxRVloNmdrTmdVWUFOOXZMNWJkREw1enZ2azB6c2JYQmdZQ1RiV1JMWDFNa2RQN05kLTB2bzB5NXBFOEVmTDdSclFaclRZ?oc=5",
-    "published": "2026-12-22 09:02 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Vikings, Jets Receive Intriguing Take Involving Kevin O’Connell - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGE1VDVRRHY5dkpDTG85QUdFNXJjODVrUHBHTEtjdFRTcEtXZTAtSFYzWjB0Z3RwSVd5b3VPczl3YzZ2R2VzMjZiYTYwZ2FnZEFyT0JyeXdlb241Yk9LNEZDaEU0QUdmYWM5WlZ1X2Z6Rkc1ZDNsaXptYmZoX3Zvb3JZcnBOeENJTW1ZOUxOMkdwMmVqczJHQlFR?oc=5",
-    "published": "2026-12-22 08:48 UTC"
+    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTg3RUxLaldhMTE1T0o0NXlSR0ZFekVmaGM5UzA2RVBHTE4zZ1J3dDRieFoxalhsSU45aFprSHhuc0pDdUkwODQyUDlqOWJjMWdNNWhORkZWc1NNLUNndF9UMjg2Yjkyd3NoZFRCMjIyb21pbGlJOW5hWmFrdTJTVGNiRWZKeDVHc3BF?oc=5",
+    "published": "2026-12-22 18:31 UTC"
   },
   {
     "category": "Technology",
     "source": "Google News",
-    "title": "The spatio-temporal characteristics and key city identification of green innovation technology transfer in the Yangtze River Delta region - Nature",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zaVVEMUYzSTZSSUFad0NnOGh5VW0tQWFHRWNXbVNkeml2UnBmdlh5cVg5WHljNHIxaWZ5eG5RUUNRZ3Nlek1uNlFxbjV1Wjl1S1FNS0g3V3RFUDVyZW9z?oc=5",
-    "published": "2026-12-22 08:17 UTC"
+    "title": "St. Thomas police investigate theft of luxury SUV using technology - CBC",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0oxbkhZY0I4TkZ1RnV2OEN5bWwzLU5CU1hNQ1lXTWxUTDJYazJTSFlVUGpqMWpXd2c5R3JJWWNuMHZfbjlRLUROOUd1TWU1TWxYYTFpVVRPZFhGUlBkNmxZT1FUY09PbkpsMWZvT2N2TkdSc0VzN1VxampxbGJ3MEpaUHhxNXhhenJpWThfcmJneFRFSzVBRFJkWHBGX2RmdnRGNjBaeHE3aTliOUpZQUlITQ?oc=5",
+    "published": "2026-12-22 18:29 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "5 Greatest Co-Op Games of 2026, Ranked - Comic Book Resources",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95Rmk0NXlZbzJmWUdpS2QyRDhfVGIzbHlycnUzUXFDaEg1MzA4a2M2M09HYXZNQ3lTdnpUcnNFLTBCcGl2eDlxZTRhYnU4UUhJX3RESWlZRGVnaXFpMlBfZWw3Zw?oc=5",
+    "published": "2026-12-22 18:29 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "You're all being too nice in Exodus' demo - PC Gamer",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QaGRhVldjc25jNF9ZbkVSZTFvN2xqeERzR29iZnhBZFZ1cjNNdEJMUlRrT19qT3VnNUlzTHVFeUQ1MVk0VldZa1VkMkswYTBqOGNyRm52S3NJYUNCdjV2TXBfc0R6cklyVVFwYlBMNnMwd0NLbXZjNGdkN2hfZzQ?oc=5",
+    "published": "2026-12-22 18:15 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 18:05 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 17:58 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Cleveland Browns practice squad roster raided by future opponent - Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGRLYVhVc2xtWjl3RXlmdU5KZWRZeTZyVy03cEVTUFhPUUtNMWhKZjF6dWVaS0x2Skx0d09vV3hNY2J5WmZJb3JkSDI0MlAtMG9Ca3ZaUzNSdXJaTi1ZcFdoM1ZodlVxWTVqUHNNbU1BbGRjZFkzV21mZ3pWalNjSTRNd2ZVSEU2Q3JpTE4zcUhlVFE3dUE?oc=5",
+    "published": "2026-12-22 17:52 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "US hospitals are pushing AI. Nurses say it makes everything worse - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTBLeVhrdG51Vm05d1QtMVViQi1IVGJqN0ItLUxTcUNiclFyT3hQMElTZFVUb2ZxLWtsZmgyU3pieDhyZnFQYXh1dUFVVnJKLVBZS0Noc1hlUlhLTzkxaUxFZ0ZjdTNub3otd3FNMExqMU50VUxXcUdNamdFVWQ3b2JSbWh6QQ?oc=5",
+    "published": "2026-12-22 17:50 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjR6MWtLUlVLc2lINU5rMWJkWVFRV0JWTXBhN2xDWE1rWnZETHVmZjNldDlyMjBkWDkxVndXQUpkcjl4N25ORHdSZEZ6TnJPRnFOWkRzdGwzZkEyeWpyUVFramIwbEVMRVlscWdIbmVnME1XMEw2TVcyTFNvQ2o5U2hOSFNtb3VTdXdoRW9JbnNhLWVLLWVkLUdXeElvYXdxenJvZW5ibTBRQjZKNGlDbVZEMlNPdm50TkNxN09WSWhDZ9IBygFBVV95cUxQakdkQUVVZmVraG5RbVNtY0VrcUx4djAzYWxXaGhpRjdCNy1tbjh2VE92TUNmSF9GZWN2OGJhNlZsN0RWMTlRQ2drbzJZTUp4dktnejZ3eTJEMkY0bnFOYlprdGRHM0U0M24xYmdxR2xHRUhwMlRfZWQyUl9sODY5T1l6TmZCekk0YkRYT3pSVWhlQlh3TzFMcERNWE13TkNBdGYwT1JIei12M0daYjVPODk1cTB3dU9ldGtTUEE5QzQtZVdfWW13b0hn?oc=5",
+    "published": "2026-12-22 17:47 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "9 Open World Games To Play After Finishing GTA 6 - Kotaku",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqdVJDVmFOdlZ1UF9FdUxHY2pxcWJ4SkVZLWRwbVZPdGdjWVB5LTN6aF9aVnhOX1hmMmk3bTY3VUp4bEsyc1pXTngwd253MXctWmZ5c3VhcE1BQkNjT3pELXdGdTluZjBMZnZjZHBhWDhvMExXNmJBUDQxN3JTXzg?oc=5",
+    "published": "2026-12-22 17:37 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 17:11 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Memphis football player Xavier Miles dies after medical emergency at practice facility - CBS Sports",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1ZJcDFtbnQ4WjhyLVJzUGpERExGVnJnOXVsUWVzYlpkNlJjSVE0V3JrVkNuV09fclpiYlphQVcyTXByQmZ5Q25seXBmNG9WMkJPYWNyMUpmazBydVYzSjNDZ05vMkpYU2Q5VW1GZHlqQlZlenE2eVNwakdQV2dlME5Ta2hoSlN6ZkZWa2d0eGV6SkdqS1BwcjRIQ3dzS0NRc3VtSGMwSnMyY3pFbVdF?oc=5",
+    "published": "2026-12-22 17:02 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "College Basketball Catchup: Utah State, Ole Miss Both Upset, Krivas On A Heater - FOX Sports",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMURiXzZCWmJlYkFDZ295eFNtckVtOFJldndUcFVaYzhweDdScThIbmJLdmowTzhZd3NVTlRiS2ZvOUJkSTFlX1hzWFc1SzVCLUEwdno3TlgwaEZCOEJsNWh1bTY0SXFWTlFDSlpybTc0czJvNmtoX1JUUzRNU1U5WmZEVlJhOTk3SGFfWjR0eWZwSFRTWWlCblJ0TlJnSFJadkFQN3V1allmakR3d0N1YnVxN1I2MEVXbmxZTlVZTkNQR1ZTR182bWFXb9IBywFBVV95cUxOQ0ppTTZZeElqSEhnZkxwUTh1cXNOV2d2SmtaVzVsb3NZM2JiRXE3Z3RXazNWMkdsY0NkS0dDTzRreDRUbzBmU05wSndXSS13OWo0NTF0NThlVThJcllUV0lkbTVoU3F0a2FfODJSOW1qMWtWdGtXbXJEV0ZvdElmR1J6cHV4SUc1c0o0ZDlUcHZSdXNSbkFLc1VRMGphVmw5TmlPclVYT19PQ25mdWhlSXIxOHRHb0pMcnNaaDA5VmZPWVhyT0ExZm9jcw?oc=5",
+    "published": "2026-12-22 16:54 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 16:41 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "The 20 best video games of 2026 - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQzJGbHoxVzMxTWViQUYwSlYxY09qcVZRWjZ6MEN1azFxTElKanUyaWdmVXc3U2N5NER6MU43QkhlN2RuQ2w4eGJfd2dUZ2c1NWROclFlZ2ZkOTlibTZEWnFfaTZMbFNVV2FRMmc3VThTcEFERy1fN2NjOEVXZw?oc=5",
+    "published": "2026-12-22 16:38 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History - Variety",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
+    "published": "2026-12-22 16:06 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’ - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFpoTzZPM2JMaW0xNEcxRXI4cDBhTkJObXVJZW9YcURCM0p2MlVhb3pxZ29qR1RZMEoxWXdpRndKcEdtZlpFRFRFQ0puVnJ4SnR5RTdjcWNPVGlzOFQ2dHQ0OFIxeVhKOUkyZ3JqRHl1Yy1nbDV1MXdqZWV0NTE2Yg?oc=5",
+    "published": "2026-12-22 15:48 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "Amazon Offloads the Logitech G502 X Lightspeed Gaming Mouse at Practically Refurbished Prices, but It’s Brand-New - Gizmodo",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzdlRFVzeEs4SWJDeFQ5VnBXazhUV1dQbnllTUxGbWFBWURwaXVxM3BIM24wMjhvZnhRVjVRVzFaaGpvRGlBSVVSM0FtY201VTk2YXc4Z3NNQngtQVQ4TmIwdVlFU25acjk4cjhFcjBBVnZVWGhRQjU3bFUxX3JGVjRfeWRMYmNtTVVjalM2aUZFUGNiSldTMG8yRWJ3azdleXdUeWVPbXRXODMyOGgzOFUxc2pNdFVORGNZYjNPTE5HYXdadHptTGk2YUlDbUVtaW1zWkJEaTFSZw?oc=5",
+    "published": "2026-12-22 15:40 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 15:18 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "Major Xbox outage stops some gamers from logging in and playing games - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd0pMNFpCdXRXeE4xd21HV2FsVFQzR2hGSUl1TGxYdEZWRE5SaGtjNGVSX01kSU82TVZIMjh5bmlNMF9CQ0pUcDNEdjYwam1tT2R1emdBanNjYTg?oc=5",
+    "published": "2026-12-22 15:01 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWVlZlZqVFM2clFlWEgyeEx5UVM3Qm1mcndzaVlPUEVBcDg3RXRVNmVlNkpoTFY2anRRY1hqekxBVzVGdnNJRnFrLW9mMERtM0ZsZ1p1b1VXaDN3U0NrVk9CZzcxaFhTUldRZEQtU0V6bEtpRENLeGR5R25VdGtHRHlFT1dHX3FnM2c?oc=5",
+    "published": "2026-12-22 14:52 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 14:38 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQY2t0c1JJazVEQnZ5VVM3eExQMnVrNWI5TkwxWlZ3OVpYZWF3MVBaaG13RkIxQk4yOXd5RzVTRlZiS0U3SHRpVzlBUHNGcDFFbGN6V0w2Z1V1RUhISHBSUDJReFQ5c0pDOHR1N0RqRnFOUHFwdXNoOTBYQnREZDZlOGpyTm92MU0yQ2ZwbzJZU3F3ZVJvRVNRMWw4M1EzSWR1bHF0eWhjdzhmbmE0aFZ6Sk0wako3THA4R1pmY2VjRHNudFNhektUWTU3dVhfR1pwVXJqc1Vzcnh4OUZpV2VnTnNHcFZTM25aN2tEOVlUOEI3YVJqQ3QybVN4bWtGTXplbEZteVNTNWRoZ21jU0FabXpPOWN3ZUdoYVJQa9IBogJBVV95cUxOanREVENNMEw1cG5uYTYxRE5vNVcyRG5fbnBza1pxc2RWWk44dVluQ0FTeXVwa2dOQUlKS3BMVXBUV1lNUEtvczVPY2IyQllUWl9zUWt4OVJUZVN1d0MyQjZSbTNPVFNubmQ1SWJLLWpNaF9Dd3NwVXIxMXh3eS1rRzVxVUMxVTlpa3Z4TkR1RjYyZ0tOdUN4Zk1oSXFqZlJfV0RmTFJoRU40RzZZeldEcE5DdVVVck1OeEpDRHF5eXNTbFVrY3dVSHVBTjJaazA4cFRFMGtpOFBBSlJ1NHJ0WEJXd0RDYmhJSDFkdllVSW1QTjJzYmNzRUd3M3BvZ0xGTjQtQ0Y1SThaeWYtUXJMMWtLWExvNlpiMDNYLVlxaGxxdw?oc=5",
+    "published": "2026-12-22 14:19 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 14:07 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners - Fox News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUl3VlVUaTg5NHBQcUdkTkR2WWgxeFNxMFlBN28xVzV1cUJCRnMxaFJMQ0xyTG13cW11Q2lLX2JYQTlQejRmVEtyYTJXcm5uSFg4QWo0UElfSExIbUc3VmJySENIQlpZcnc1SmEtd1RwdEVQc2ZhaXA0Y01KWGFOdW13cTE5WW1fMDdqWDZZbS1rWWE5MVhuQjgwNU5yd21kU1lkQWNsaTAwQUM3Wl96YzIzQXBIazVjY2c?oc=5",
+    "published": "2026-12-22 14:01 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Our Favorite Sports Moments Of 2026 - Defector",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11YWp1TFNRTGt0SkFWN3N0TTVPaHV5TDRhaUVjWklTUEdER3VIOHozc0psQ1VrSXJraFVBNjVmcU9BOVNiZ0ZEZVJrMUI2ZDhNcEgtN3Nqc0doVGZ4cW0yanBXVTZ4b3M?oc=5",
+    "published": "2026-12-22 14:01 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "Xbox is down, stopping users from signing in and playing games - The Verge",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
+    "published": "2026-12-22 13:07 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "Playing XI - IND vs SL 1st T20I | Sri Lanka tour of India Squad - Cricinfo",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0t6dDc3R1lhNElxWXozU0hUeVNOcXNaTWlJNXk3OWpHT3Q4cWNqZnd1Q3NXRElsSU9oUTFFaTUxbDk4aS14WV9LSHZxU2JOQk1lWW5qSEN3UjFqLWVHT3JrZEVVMkZtbk9HYnIydDJjQ2cwRU1NRGx3VlBtREZRdzM2dXFFUkVHRWNFT0s3a3pEOG9IZXBzNEt5Q0k4SnVPN1J3aFRjMnFUSW9EM08yTDMwZURhVmY1QU9J?oc=5",
+    "published": "2026-12-22 13:04 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "AI doomsday checklist: What to stockpile and print before technology goes down - Cleveland.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFY5bTZpakRWWUlTV3JCNkRZUklSd2gwNUtjazBWRkJjWElzdkVtd2pqYWwwQlNJNUttV0c0Ui1aaGQ4b0lYNm9aMjVMZG5kOVdkTXlRUVg5ZHB5RnNLcGFfQWZjRFpwbzE3MHlYeW9GZDBSUTZ5Vi05QjdUNEMzZ2YxWTNOY08xVmtrWG5WaWF3Qmp4Z1ZMZWhxUW5pTjVNb2tRV3VRalZtNHcyTjVkN2VxMHFhanRoNzlhOG5R0gHSAUFVX3lxTE1fQlR4UmgwTC11UGV0YUNiTjdzX1Y1emFxeEctUjVxMjY0di1VY2dVdmtKMDU4aW5pbXlSUktwb2F2RjQxTWFTcUtsbldMd1ZncEg4SERZMzV4TTJNekJOUTJvVDF1Y1dpNVJaNDkzcTlIZFV3ZVhVTlNfVTl1TGk0a00tX2VDcFJ5akYwa0NDaXJMSVZTR0luaVh3dXRKZDhQcXJTUVVVNXZ4SU0zcUMtaWM5X01obTBRRUR4Zl8wWkdDV0FiV0tqNkcySm9GbWRCUQ?oc=5",
+    "published": "2026-12-22 13:00 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 12:57 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "2026 Fantasy Football Week 16 Defense (DST) Rankings and Streamers - NBC Sports",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSGRYdWFKN19vdFJwSzlDd19uM0diNmZLcm1sdXJsOWZMc1RmVThyUG1MbG9kU1Vhdi1KN1p2aVl5cDJVM3k0MlFTelItOEp6U1NseHN2SkQ2R2RUc3daWFJpWTJfcUxuNUliQWJDUklyZ0ZIb3dkTXBxYmcwNTFYbU9zelUyZFlGcTBvMnJzZnQ3VVJlMGR3bmxZaXFEbHBDb2V2VjRkRWZnc00yRWE3T3FR?oc=5",
+    "published": "2026-12-22 12:56 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22 12:47 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5",
+    "published": "2026-12-22 12:15 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "Making A 100 Year Old Airplane With 21st Century Technology - Hackaday",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXlMUWJtR0dINGtKVXdENWlrd3pSdjBJTXBSQ2VUV3A5X2pqV3JzS1Q4SlVERWpmSzVfN0pyWXkxS3V4RFlmd3lxRlRmS0NLLXppOUtfQkJEQ0EyVTBKNGRYYlRGU0VpQ3d4RXZuNjB2MzNhYk5OOXVBb2g2RFpUNnJpQm1oYWotXzNXNnZWaTRxcEZXYllV?oc=5",
+    "published": "2026-12-22 12:00 UTC"
+  },
+  {
+    "category": "India",
+    "source": "Google News",
+    "title": "Pakistan PM's rare admission on huge economic gap with India: 'They got ahead of us, we kept... - Moneycontrol.com",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNzZJYjNnUjRuTUZYVHBVNlpzNnNxX1FJTGJmdkZSNVJzSzZ1cURQX1JfdXVqcm9QWVE4a0lJbmhyNXlPYTVmcVZXNVd2YzdNM0FQOVZnS1JRel9aZmVVS3NUZWVFcDZhQWl2RzhLY3hLbkVyNUVyZkVpWFdyZmNoQUVFLW04amZYOW5pc05LbDk2QW1XZzN4R0R4bmNhVnNwbDVsR0NLVHRBb1U0Q1FDOXFqaGUzQTNubGt1M1k0V21fU3A4dldqQ1lkbGo2YkxBNURBMVdlSjJJNWNObms3XzkwbHlPa2fSAewBQVVfeXFMT1lGTW5UM2FxX3JpWFh1SHk5V0NEVUVpMS1fZGUtSjJiVUhEWWpEQzVCMVBzMi1uNXpyT1ZIMjk4TXhET1lMQUZhZmdkOW81TWZrbFliaHAybUFkSmdxMXJKRGNIX2FsM0ZIbFZPU200ak4xcms1WjFyQkR3YmhiT1h5S01sUEUwTFdfWXAtQ1R4RWhNNWlEcTgzY0Q3RE9sV05ZdnViX0dJQ0sta2plRHVSS1ZjM1lOWTBlRERzVDZvUjIwQ0F1WlBkMlE1R2lEY05ud1YzdUNCWGM2MUVsU0hVSWhBeEpHbDhJSlo?oc=5",
+    "published": "2026-12-22 11:14 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology - CoinDesk",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUpMekFjX3pkbUVMS29oYXFqczhNTVkzZ2FIZ1pNdDh0VFcyRElRSEtvSlAtZjAtZDJzbGJycFY1MUNNemlKdFpXMmZFWlo2U2lSY3ZEQWpFZGVtT3JQWG5CdHo5YVVUbHFDa01VaUY4dy04TjdvUUlnckNPVHpZanZ6U1ZtcUNkZmotSHhUS1BCeHJiWTczT2lvM0F2Z1RpRDVmTVhPVDRILUJXSUNOcWt0SmdsS3NyZzNJeGJJNU9haUR0TzhVNDQtcHVKdUU5VkFKYTlMZUoxYTQ?oc=5",
+    "published": "2026-12-22 09:32 UTC"
   },
   {
     "category": "World",
@@ -86,79 +268,37 @@
   {
     "category": "India",
     "source": "Google News",
-    "title": "Bergner India raises Rs 250 Cr from A91 Partners - YourStory.com",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3lEaGRtQjhtQl9LZ0NkVzZCeTg5Mlg2Q3plSFU4RGNiNGtYaGVNRk5RbDZqejhhdnh4WjFJaG51U3BzaW9zejZhN1JKdDhJdmozWVVqODQyc2Q5S0l2U1h2aWs2UHpQalBuOEF0a21OOTJkamRaWXJwajJNTklrMHNCSFEtVnJh?oc=5",
-    "published": "2026-12-22 07:39 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22 06:54 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "Opinion | Don’t listen to the doomers, Timothée Chalamet - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFNzN0o0Q3oweXRjMXJCbFlwdVBPejZ5VVgybHlPaWNDMUpmbUVOMHdEd0ltc1ctckxEUWFVSXMxTHJXOXpEajNxMlNvdndyeHZYZ3FhbTU2UDAxOWpfWXVnOWRoeWRjVUpmNTRFNkx1dDVZS3B4M3EwdWdBcFdtaEZ6bGIwNnY3YlJRbHQ4RFQ2NDMzNGJvakxXLTNoSmEyZUdxVXBJOVdFMjVoVDFRdA?oc=5",
-    "published": "2026-12-22 06:41 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22 06:00 UTC"
+    "title": "Kishan in line to lead India in ODI series against Zimbabwe - Cricinfo",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzc0MnV3bUdJN3dnZmgyMElaR2ZXYTFGZzY4Vlk2ZncyYUl3b0o5ZXhGLVQxRmRJbmNHQ0hITzhfcktzMkhFS194Y0lKZVY3bEF4eFZxNGItM3ZLWVYtd1dydnRtUGxfTTQwcHliMkJWQ2VQQ2NlRmdFeUsyV0dFYXczZnJKd2ZjTWFRLUJWZ0xnTWpCc1hySXdIb3dzdUR6TExCbFlmcURYcGNGZ1A3ZkdvbFJ5M1huc3dERFVOVmpFYm8tUkhfM9IB2gFBVV95cUxPWXdzWDU1Yld0T3J6czIyd0JIODFGU2xveW83QVNTckwwWlVxNDZqZEVXR1FOVFgwVlI5NkR0enBKQndKaml0b2V4WnFycUQ4dWU2OURIWDZHcTF6d3o3c3RLSURZZ2dTcmFDUTVFem1Lb1VXM1Vha0I4cG1NY2pRcTUyQjhzVXBOV3dnblFLY3RxOGlydWFEblQyam9VUkR4LTdoTExoRzlPV3VRcTBseEt5djlHVElRbTRnekcwamZ2YzJ6eTViNDlfQ0NoMnhCR2lUTVlSUnhkQQ?oc=5",
+    "published": "2026-12-22 06:22 UTC"
   },
   {
     "category": "Sports",
     "source": "Google News",
-    "title": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC - CBS Sports",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjkyS2NRbEFOVmtWYlZDdUZXekZ0UmJMZm1tNDZiVkNvTjlkWnpKU0EyajU0anlNVnpPZmxJdG9IWHBzdk1FLW40bkRUUmR5bk1wM0hzRU53bmo3MnV5dGxWWDZRZXZDRklXRTJqdjE1R2p6dzJvdVRMd2NYdUhIZFZ2UmFrbVVENHFjVkNGOS13QQ?oc=5",
-    "published": "2026-12-22 04:30 UTC"
+    "title": "NFL Power Rankings entering Week 16: Can anyone knock off the 49ers or Bills before Super Bowl LXI? - Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakVmTTVSSy1LeXpSNFJBR2hqMG1oekdaWFBNdFBpXzZPRXh3MXJaVmZaUUxmQV9IZUZFSFNUM1hKZEZseVRzRFA0bm5wSUdJRk8xaXJJa3lhbEhNRHRlUlp2TEtpd0xGMGZfOEg1YkVhZ0d4Z2dWWFdkRnhfTUZtOHJLcEdoZ2FVS3RlaDlDdVRIb1g5bExUdGFmVC1RdU5hVXJGaDRZM2s4RXF4Um5fMG5QendLUGEyVkJwZVJ6YlBNUzlyNUw2NFJHVUhaZWE3eEF0MlJkUVFxTU9DVmVKNE10bw?oc=5",
+    "published": "2026-12-22 04:43 UTC"
   },
   {
     "category": "Technology",
     "source": "Google News",
-    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
-    "published": "2026-12-22 03:31 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "India and Sri Lanka brace for a tempestuous ride - The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVVZVDE3eWFjbklyYjdrZWFmVE83TzhZNUhyWlhBeFUtYXZLZm9pRTAwWWQxN0RLM1F1ZDQzdVBFekxYd3Y4XzdFblNFZVF1NWZ3eW5JN0FWbFU3WC1halhYM2hnbHdKeFh6YTB4WHNnTG9zbzF0a2phVkpUSnFnY09Sdjh3YlYtdVpsOHZ1R0V5M3ppaHJYSWtNeUhqTFlHaTdsZ1ZWMlZKN2_SAbIBQVVfeXFMT1A5RUdnQW5wektsTEpTamhpTW0wdWx4RXRMSngwQm9BVFZ0dXY1OG9ONldVc3BMbFdGVTEySFFjSW9kMkgySFQ5Q0lPUHNvQVYyTUdwczM5VE9rcHNpR3YtUHFXREM2UG9qRHo5UGhSZkFYTFB2WFFadlMyOEVpeXUxUWdjUDNxdHdKOUh0WnNtVE1DdjNJVGxaZE40VlJwVTRsVkVEUEVvdS1WQWdmSjBRQQ?oc=5",
-    "published": "2026-12-22 01:45 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 22:44 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
-    "published": "2026-12-21 21:25 UTC"
+    "title": "Self-healing technology prevented over 94K Buncombe County outages, Duke Energy says - WLOS",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXhuTWVLeXphQ0VSNnA3TDNVcUt2alhGZlh1UElSMkRNSi1LS2ZBSkJjWFU0QWkybXZzcExYVDRaUFpGeVhYTEpYbkJ0ZG1JQnhVMUhERE9CSzY4NmQyc3hDOWdzNVJIZmNrSnNtTTdOM05lQ01jbUxUVHJoazNFV1pSanlNQ2NzaURGQk84ZVNpUW81WTgxMWp1Y3BaWTNlSFJhYW0xZi1IY1NpUkFIOS1HdmhZVGUya09fZ1FlaUstMmc5VkE?oc=5",
+    "published": "2026-12-22 01:59 UTC"
   },
   {
     "category": "Gaming",
     "source": "Google News",
-    "title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: 'It’s Purely Human Plagiarism' - Kotaku",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNUw0S3lTQzluWnFDdkd4aUZ1SlljXzVfckxmSWk4aXZ1XzNzZzlucURQdkRFREEwa2tRMXhqV00talkzb2YxUnFpU1hHTE1YTXhRalExQnJGc0xjRzZ6ZDJpWmVjejV3VkU1UzRGQlF5RGNJdXFSRkxfaV9ZRkJ3elZpak51NXJzNjd3bUhXaHFxV3phMkozY0MwVkl0UVhGaGFoSFBMWTlBZVhCZkpuSklTcWlLVEM2cVZSc1h4a1RsQms4S1JqMVhidzNQZ1N0UFZ6QkZOZlpGVmYtaEE?oc=5",
-    "published": "2026-12-21 20:30 UTC"
+    "title": "What Does the Shake-Up at Nvidia Mean for the Gaming Industry? - CNET",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83OEx2c2VMRVlVM3dlRlVncGNsMVp1andlSVdPS21DOFBxWFgtOVFUU1oycmd2LXBkeGI2aTBuSmxWWHd4TElrUml6QURqa2N6NzZHTV9SVWM5MXNfY3Fialk4UGxjN0RBZHNhdEF5TVVSQmtaSnc?oc=5",
+    "published": "2026-12-21 23:35 UTC"
   },
   {
-    "category": "Technology",
+    "category": "Sports",
     "source": "Google News",
-    "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
-    "published": "2026-12-21 19:30 UTC"
+    "title": "California files lawsuit against DraftKings over daily fantasy sports contests - ESPN",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlSSUJvYl93cUpjZmhlS0FKRUZVc0plLW9BMGtjVXlXYlB1T1hscXhLR2sxWnY5bWRDcS04SEVQZDJZWDF4aVVLZ3RYeEkyamxad0tPSGJRN09MdVhSQmZGNWZrWXpqREV3Y2p4SmFVRnJCNm9ORVphZkZoYjA0ZF9kMHlqT0dJWUc1akdUYjhjZmdISVhtMnRhbUZKOWpIWmZBUEx3?oc=5",
+    "published": "2026-12-21 22:59 UTC"
   },
   {
     "category": "Gaming",
@@ -168,48 +308,6 @@
     "published": "2026-12-21 19:00 UTC"
   },
   {
-    "category": "World",
-    "source": "BBC",
-    "title": "Two polar bears killed in Iceland after rare sighting in country",
-    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 18:58 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 18:35 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Cliff Bleszinski: “AI Is Used by Almost Everyone I Know, but Nobody Wants to Admit It”, as Epic’s Tim Sweeney Says 2027 Marks New Gaming Era - Wccftech",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFdZaVB2UzFra3F0czBnR2JRVkY4T3lsbHlVMW5ULXNCdDk0cmVsYWRELXZGZjdDMmZKOU5peHlIRURrZjdwbEh0RG5iWUJKckM0Vk0zNVlrM1RodC0xOFVha01iSnhDUjh5a0RxYTQwaDFzTHpLaXljOFJRQjJQczZEWmFUcEUxQ0FOeNIBkgFBVV95cUxPUzYybTRRNWJWR2xrd3Jsa1l0amo3NURGd281Z0ZzeTBXOTdmeDMxTUZGaDZ3MGt5OTVsVEhvX1hyNXNRRjZhc3k0T2EzWGMybHBaS2RYSkIwOFFYZFEyd2xVVEFIMFFRd245eG1zbG1TeDFZd3BEWDgtc0JWX2RWNFdKMmptNlNpU25CcFgtYXNwUQ?oc=5",
-    "published": "2026-12-21 18:10 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Naughty Dog's Favorite Games of 2026 - Naughty Dog",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uRGtUSVpyTVVKRTBJeVZORFRaXy01OExGNm9vZldWb3lUaGVLOU1FYTlibmJOdUlnLUFYWm1sNzVUZVhEanNsOVdOcFd6NnBCVHVSUFRRdFJZMVdvUjUtbFV5QnExbXJvdmI2c09FN1hsUkVYSUE?oc=5",
-    "published": "2026-12-21 18:00 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 17:59 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 17:38 UTC"
-  },
-  {
     "category": "Gaming",
     "source": "Google News",
     "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
@@ -217,81 +315,18 @@
     "published": "2026-12-21 17:29 UTC"
   },
   {
-    "category": "Gaming",
+    "category": "Technology",
     "source": "Google News",
-    "title": "Imran Khan's Top 11 Games of 2026 - Giant Bomb",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWEljU1RLU3R1bW9tSGlqMUhvdElSNTV4NkVEcWwxcDJYZGV4NUJESzFRTmxhYVhackRRdmo5cVlyOHlGT0JzS0Y0eFpVeFByYWRGVDhZcUlpak02N2dQZkVWclYxRDk5bkxvSTZ4WkU?oc=5",
-    "published": "2026-12-21 17:00 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch - Cricinfo",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN05WWGllRGg3UkJ1a0N3SV8tb1RMQmVWYjRNVkp5UG5JWGlDdW5hYVl1NmtOWjdpZ1p4Wkx3REx2SUwtQ0ZQaDRlSVNXTkFib1FzSkQzNFIyc3NQVmxHcUg5Y3NWQWxocGFMNU9COWxYOUp3OGlrbFVILWpCQUc1OXJUSTNMRzhwVGhoRUV5TW11UjhuUXVKWGN6d2JLbXNXcTh0QWVuU0hrMkNqdTJuZXJyby1TTWs?oc=5",
-    "published": "2026-12-21 16:54 UTC"
+    "title": "Big Technology’s 2026 AI Aura Rankings - Big Technology | Alex Kantrowitz",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCQzRYN1FMUGdQSXFzeFlubEpIX003anA0MldHdGJsZWhQNlNZOF9vVFJjLVRhOFpnNEdick05VXdRM2hGMFhzQXREMDhxTkozaHd0R2Q2Nm92eGM5ZTR6ZjdEQ1RGQmFCNUJJYktOWDh1SVZsYWRRZA?oc=5",
+    "published": "2026-12-21 17:21 UTC"
   },
   {
     "category": "Sports",
     "source": "Google News",
-    "title": "Micah Parsons’s comment about Caleb Williams is being oversimplified - NBC Sports",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeHdLekVPbVRocDZOM25Md21SeEd2NFRNZk1sbFpZVHRWR092NG9jYTBTejk3WUJtTXAwUGJmbFdUemZ1bVJfU0M4a2tUdnpfVFlCR2NGQWFEQTRIT2hOSkMxOHB2TWt5ZGZObWFmeTlnMGI5TG9EYmlpWVd2LXZwSFlMMGlsS1MxNjhlLXBiWF83aHY2a2RSeUlQdWw0NXZkd0hydVQ2eE5CSlVGMzVZLUp5MTdMTTZReFFhbmdrcTBoMXhNZlRhaw?oc=5",
-    "published": "2026-12-21 16:48 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Greenland's PM says plan made in case he was seized by US",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21 16:47 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Sony Surprises PS5 Fans With Huge Last-Minute Gaming Sale - Polygon.com",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzlxWjc0Z2dFMWt5SUZZMHVYaXA0dy1pX2c5ZXVMbW1UdzJTNFN5UF9aT1JSMmh1NmMtLUFvNUF6anBsaU93TTM4S0ZwWkF6UVVMOTlfdnQ2a2VKVUFmejlxREh2RVRHSG54Qno2bGNDczRmX0M1cTlTeExxSk82OUQwbndVWFRnX25Z?oc=5",
-    "published": "2026-12-21 16:11 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious. - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHY5QjNyTWhod0N6ZUJTN2tZZ3VGb2p5TTVjZy12eFpIenphTjlqQk1HNEdWcjNldktLcW5pZURTNFUxNjNJckhHMzlqdkg0RzkyWlFtVW1ZcjJ0SE9aamxYY3kzcUNmVnAtXzBsZ0dwNzFBeC1VTDRMaDFPenlCVmp6cDFleER3RmNfcUIyTFQ1T2xoRm5vamctZFNoVkNkREhsXzE5MHVqNFFoQ1hTYmZnY1diMGhZVl9hYjFDOHhkRUY5N1Aw?oc=5",
-    "published": "2026-12-21 16:00 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "The next generation of game development - OpenAI",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
-    "published": "2026-12-21 13:54 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff hits nearly 160,000 likes - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN0pTeUZ1Y2c1ZWgyLUxReVQyZzQyaDRzLWlSbGRvWnBGajFhbE8zRW5LQVZyZG01Q3NpbWlSV2psVDQxSjFnQmpDWURqQi1iaTZUU2lpTThZYnNTSDY5Qnp0N0pZZWVNalYxZmVIR1lMcTNsTkl4NWthRXpEdzRZN3RMb0dyTTRNT090Y2k4b0o3MTNkR1BVZmZzbVZ6bDJjWTJyaUFxeGRIemVyQnZkdzJ0ZDNHdDBYRzlSNVY5R0R2N3BVOTU2ZVJDQ0VzYy05eHNNTlRFS1ItdlEzMjhJeDA1enBHdnhqRDBSeVFadEJHNzRPV0t3?oc=5",
-    "published": "2026-12-21 13:39 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOW9COHRIcjByekE4Nm9uRGRzNkpVOHhTV0kxNm1YTDhDd3FkNTh0ZkZKQzVHLXAtVzFsMndGejZQWDdZZllGYnZPRGhiXzhfVmFoNkxSczMwTmkwcm5NclRhYWhfLVFIR3oyOTJnWks4bjQ3QnBWMzJYMld2cHZiSU9td1FwRWw0OUpkejJVTQ?oc=5",
-    "published": "2026-12-21 13:18 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Wetzel: Does college sports need protecting? This year's CFP says otherwise - ESPN",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUklWampGOC1iVXk3eU1KTUttRnhseWhQQk9xZVJWUEZTSVlBcXpYVFcwRnNKc25mcXBLa0E1SklqNDNDcnJRZW1tTjJnWkZxTkpiWnFjaHRwMTVmSGlqVEdfb0FTR2YwSmdMVE5rb2FXeUpUbk5TRlF4M1hwa1k0Y2lja21KODZHT0RXTWFLcy1EbnlaeEI3Vk5jaTQ1UWc?oc=5",
-    "published": "2026-12-21 12:30 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "How a Bloomfield gaming lounge is building community one click at a time - 90.5 WESA",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2ROcDJoNGlzMUExNVZHVE5Lam9mLXo3N0tOOWp1S2x6UVZIbEhaZFpoeFNZTktxOTBDaTNUZThtZEFvU1g0cDVHTEV5a1R1SUluRlo5MHBGbkplRVhzM0hDZ2xvRU9kMHJaczdwU2lwbEI2dmYteVB4aF85OE9LcWpJalhieFlxbnZkbXk4SkUxMDZUTlVN?oc=5",
-    "published": "2026-12-21 10:31 UTC"
+    "title": "FOS Crystal Ball: Predictions for the Business of Sports in 2027 - Front Office Sports",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNG1fYkVPOXVBMFVMZDRZdjEyT1RSVkNMVjN2ejZrcl9pYTJsN1VuMVd2a3JsU3dpLXR4bjZ1MURVVXBkVUpFWVVfcTRkdS1wclN0OHRvZS10Z2sxOEEwRnlVVGoxM0RiLUZxY2hQNkltSjIwd1lDRzJLOEtkSGU2Tmt3dzM5Uk41Ym9hdWFoamhhUXJGUUpJMnFn?oc=5",
+    "published": "2026-12-21 11:04 UTC"
   },
   {
     "category": "Technology",
@@ -301,32 +336,11 @@
     "published": "2026-12-21 10:00 UTC"
   },
   {
-    "category": "India",
-    "source": "Google News",
-    "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWM0dXlkOWJuYWJNdHlISDAwU3J1eENXRHpuX05aSEh6Nk56WVBIR00tZFd2LUd6MkVvT29TM2w2SVJVVFVEVkxqV0ZVdUJjOFhrd1hXYnJ0ZVlIYjRvYlhSN0dhcml1UTBWUlFDbHFrbTM4RU0yMlVXa3hNT0c0czM5bjBqRDQ?oc=5",
-    "published": "2026-12-21 05:01 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "CFP Rd 1 madness: Texas Tech-Miami stunner + PCSA passes: What changes now? - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeTFMekVGSTQ4OXB1Wi0tZjNtemVGR0RRWmFKam9yOHVJTkY4YmNLd3kwVjhQTmhpYWdyNGIwSF9zQnh5bGd0VFNJMXVVU3dqX1E2Wi1jdldpZi1qcldsRU9aOGRhUlJmek5uOHNfSm9OLXZfc3oxcm9fLWFmSmkxSVd2ZHBXend5WGVjSWRURGRMZi1iUWxTMzlWNXUzZVdQMkY1d2NOR2UyWEVTS2E3ajdrR1ZBTUFPX0Fub09jTFhjekFyLXlWNXdERlYtX0pleEE?oc=5",
-    "published": "2026-12-20 20:05 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "He lost everything betting on sports — except for VIP perks at DraftKings - CNN",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZF9qUUJsMTBHV0Y2NEhVUzZoejE2emdMOVJNYUdibHoyZkhxcTBkOFN0UFl1NXFpMk1YTmRITWFBdEJjQ29ZRER3RnpTcXB0WDR6OEdGOXZMVjlta1BKS1Zoc1llTEZoQVM4aGRzU2lvYTBRYkpPSkdSU0xhUQ?oc=5",
-    "published": "2026-12-20 17:00 UTC"
-  },
-  {
     "category": "Technology",
     "source": "Google News",
-    "title": "Billionaire Rajiv Jain’s Firm Added Three New Technology Stocks Worth Nearly $7 Billion - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3FZLXF6eTZLRDlhN0lzbFBIWERubEc5MHp4TnJKcnVNRXQ1NnI4RG0zbm9mTEd5dG8tODZaZGwyQTY2TDlVUzVIZW1URlc3ZWN1YW1CeFZyR3ZLZkFBUzRGUFBzcjU3UTRGc3VfYjRiSEpWaEdCTi1rVno4a01WU2J1UmV4d2ktVE9ocXM1aU5VS1I4aFQ2Q2F0QVc5Zlk?oc=5",
-    "published": "2026-12-20 16:37 UTC"
+    "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+    "published": "2026-12-21 01:17 UTC"
   },
   {
     "category": "Sports",
@@ -334,19 +348,5 @@
     "title": "So, what does the Protect College Sports Act actually do? - ESPN",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGV0NWpqekpja2t5UHFpakxlVVVVeUYzZVBhQVFuaTRCQ2dLT0YyTWIwMzFSQlhVeGU3c2dFamNfaHNyMDdUS1c1dFZ1ODNKbGt1YjF4b2pwdExqZTdwWERJQkd3QWlmWm1ERkJtNUpyMm1RNl81eUo3RDV1TkJmRjRvbEFNdjBkOU0xZzZIemphT0FzSjFF?oc=5",
     "published": "2026-12-20 14:37 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "Satghare, Harmanpreet power India to series win in Cape Town - Cricbuzz",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFB6Yk5GUVhiTmpJUjdjTmNjbnEwTFJGS05XcTZxV0tzal9KOVNjNUtGN1RUZzBLaXVwdjFsSDhZUG1wR25jYTJ6QlFWTWhkV2ZJYl84VGd5TUpLRXZPVFplUHBXQko1UFV5LVNuR2FKWHZsU0dFM2NPOFE1bEp2aXFwWEVQaFR1RWpXZGR1X0syWHVFTkxTLXJVUWNzeWxtR3pMeWU3anoyWlFmSk1XclI5anphaW8?oc=5",
-    "published": "2026-12-20 05:42 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "The internet failed as a social technology - by Noah Smith - Noahpinion",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5",
-    "published": "2026-12-19 01:32 UTC"
   }
 ]
