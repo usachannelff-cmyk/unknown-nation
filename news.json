@@ -1,24 +1,101 @@
 [
   {
+    "category": "World",
+    "source": "BBC",
+    "title": "US working to get stranded Americans out of Cuba, Trump says",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01 10:08 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01 10:06 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Washington Wizards Enter 2027 Short-Handed vs. San Antonio Spurs - Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWR1UzJQZTBFY21RNTAzYkpLN2hqZG5rZ3lGNU5SWXRUWFVOTmltNXJmcEt1RlRYemZIdUdGZ0pZajJ0TVlCa3Z1SHc5T0dQSU1YRHQ0bVQxd3hPOTFjOEtXSURsUGkwV1RBV19pdjFWNnVDSGdSVWJDeWdpMFVfQVZjQV95c3dLc1AwV3c4RWl3QQ?oc=5",
+    "published": "2027-01-01 10:00 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "A new book examines how Big Tech is influencing the classroom - MPR News",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzNuUmhkRWhGX3RKMjl5blFobkdUX3dINHQ0VFdXQ2lWdVpKZlpEOGd1SUVjUWt6WVVHeE1uRlBUMGF0U0c3YmNrdkpTc0RqdUxycUhUOUc3UG0xVlVDRTM5R1JiS1JmVmZmN3QyM3Z3OVZQWkpXYlhLWnFLMzdPMUpGeTJUUjc4V0FqbUlCbExmRF9NWVk4a0xR?oc=5",
+    "published": "2027-01-01 10:00 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "What Bengals beating Ravens means for the Patriots’ playoff outlook - Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZy1hUjBYa2FjUkR6eUpSaklPVDNKbHFUS2hja2pKRGFQYjljcnY1X0xaUVZRSDFicnl2cTB3anRxSGp5MlVrUzN1cE5nbldUb2lVem9xOEtfZXV4MTVnMXlCV0JHMHFhcnJ1Z3BZZUdjajFCWTBEdFpUSGZyWEZ1czVDMzh0dGhXQk5zcVVjQWZoN0tp?oc=5",
+    "published": "2027-01-01 10:00 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Davis joins Warriors with Green among players traded to Wizards - Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDBEcTNRMVRHSE1UUlVHdmRwY19LdlY4TV9OSVpuVmNON2NBM3lzd0ltcHo2cmtrQUVaQlVhLW1DVWFJaEYwYm5MLXlzYXZMc2tLU3UtMzFxdDZJWW1ELXVVZjlGSGxhZmFpV255UExKaDFZMm0zUlJzVllickNQLW1BSDNmRGJNVUJFZFpn?oc=5",
+    "published": "2027-01-01 09:32 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2FmVkVnaXQ3YldjeE9MNDVVektCNG8wQVpYX3VFazVCeUZXdFJKODJJWHlDdnZZalU2Vl9IR3NaenZZSkVpaWNqRUFLNWJYNmRMMkJMemtYSUxaVktZRnhEZV9kWEoxYkJrcFQ2Ml9Cank0Q1laN1lxU200eUM1cGxLMHp5VWZ0X3pBRWxvcFB2WHB5S0hr?oc=5",
+    "published": "2027-01-01 08:35 UTC"
+  },
+  {
+    "category": "Technology",
+    "source": "Google News",
+    "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
+    "published": "2027-01-01 07:47 UTC"
+  },
+  {
     "category": "Gaming",
     "source": "Google News",
-    "title": "PlayStation Plus Monthly Games for January 2027 officially revealed - Notebookcheck",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOVlhV0FZSmkzaGxjR1htNFJRTnR1Tzh5bElTUWx2U3ZJbkFSdkhZY1VaS3lxR0oySXUtSXg2S1kxenE4Vmp1el91eGl5UGhMemQ2UGxubFV1Q2JRTmFOSjdsOVVXMVdNQWFuRGMzWUZ6RHdyNWEzR3VVb2xZNVZ2Q2JCM1NDNlg5WThKRG1Sa1lnTnpYUkxYc3NyUmlhQ3hwQXE0RjlzcXMxczZtTXpYLUVB?oc=5",
-    "published": "2027-01-01 01:40 UTC"
+    "title": "9 Video Games That Impressed Us In 2026 - Deadline",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQmhFUjJ5V09UOVp3SmJkUmx3bW1wTG5WMi1fUFV6X2FoaUhkUVBpUHU4MWlyWmY5Q2NHTXBDMnJRa2t1RGJXZ3I3SlF1RzVwd01DU2pCNTdzZW50ejFIX0puWjBwakpzY3BKbTBNeVRZRm9DUXdNaUptTHBqbDNfUHZXUkg5Zy1iMEZtYUl0VkJ3QTByLVQyMnhlaGQyOTlwZTJqdFU2WnJ1d2VUMzBqdklScURxVGxjeXA0QXhZal9nbGJVcnFKUEo1eVRUc09yYXIybHpZVGJZanBwV280ZFoxSl9sdUk5VVUtRXh5czZqaFBBMmt5Q3huWkE?oc=5",
+    "published": "2027-01-01 06:51 UTC"
   },
   {
-    "category": "India",
+    "category": "Sports",
     "source": "Google News",
-    "title": "2026 hottest year for India since 1901, breaks 2024 record: IMD - The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkVPdV81Vm5ZNkhUVS0xbVNFRmt2clhMZzNNVXBKdkJyWGE3UjNocDFKdVFBejJ3WmJCZ05MVEthRGhLNWp5WUVqaFpDd3p0Z2hJN3k1aU1GSDE4NnRwLV9PUmtrc2hSUlJJYm1vOG1QVXE5MVlNN2VaejZKME9qbWdYM1JXTUF3U2VreNIBkwFBVV95cUxPSWZYdUFWTjN1enZNcWUyWi1lLUJKcVZnT2pEN3hPNjRucGhycXh1TkYtVVFHdmNGT051QzdaUmxnZFVnOElnU2ZOQXh6LXI3QmFyNXJydmctWmlENE9Ob0xudUxPc1JJbEVvNmJGT18yWFlpZlhjQzVhTm9paGhJWFJMMVlSc3g5MWpHRGhDdjU0QkE?oc=5",
-    "published": "2027-01-01 01:30 UTC"
+    "title": "Devin Booker shows his true star form, Suns handle Knicks - Arizona Sports",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0pqWXpqVmJOaTEzLVZZVk1nUWJ3a25QVzg4OGxRbG12MEhNelBmZXRSYTZyTG01bkJvdDdTODdmRExha2VmU19Ob3hJeXVGWGM1dDkzaHRfLUFJRGVjYVdfcG9WZzFjMU5WUFpDYUFVdWdGR3NxMU5aV0ZZWWdMUlcwanBMdmZ4MndBbm53bVpCQ0VVcFVZdTV3clhmVlFl?oc=5",
+    "published": "2027-01-01 06:26 UTC"
   },
   {
-    "category": "India",
+    "category": "World",
+    "source": "BBC",
+    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01 06:13 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01 04:10 UTC"
+  },
+  {
+    "category": "World",
+    "source": "BBC",
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01 02:52 UTC"
+  },
+  {
+    "category": "Gaming",
     "source": "Google News",
-    "title": "Modern dating in India: Why everyone wants more intentional relationships - The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDNNMXdseWRRU0lqbTUySHBPblRLM3FscFRYa2N0ZHllSDlqSnpnclBWYUtJQUFTV0NibjN4TlNxbHRUV2stNV93NHcwLTRDRUd4T2FzNERqYy1yX2JmZWpCcTRNZGRiQkk2SkJEeFpiYjVBNlR2SERrY3M5d0ktRmJwWGpLMFZLNm5QQURnSEFfOWlFeTJ6ZTVfRGJqVHPSAaYBQVVfeXFMT0ViUDVFY0doUG8zbU5sTUR4ZkM2UmRsRXFQTEhxOUREajUyYnNjd2hDbWNURktOWUJJR3h4ZmdUcUhLUHVzSDUzVUpoMGI0cVFtZi15NXJCdVdnNkxSSDlvMmR6QldNU0N0ZE9YMXl1QWNmY0ZmNHVodFZHSjVnTUNuVzRHNDFMcjJnQjZCZlRlLXJ6eFVHTTVVd2ZVR0J4a0RzZGZVQQ?oc=5",
-    "published": "2027-01-01 01:30 UTC"
+    "title": "The 27 Most Anticipated Video Games of 2027 - Men's Journal",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjkybS0zNHBvZEUtbk1BRnI0WXVrbUY3R0Nya254MmNDaWZVNUlyOE8tSENpVU9aa1BUYXY5QjJudFVzN0JHSmRCYnVJNmhLa1ZpQUFzeXpqelIxZk4tcDFLV3pBbzhjSE9fX1F2V2VhUFg2NEZFajNScnk1YkxiQXhHWWs?oc=5",
+    "published": "2027-01-01 01:39 UTC"
   },
   {
     "category": "World",
@@ -28,60 +105,11 @@
     "published": "2027-01-01 01:08 UTC"
   },
   {
-    "category": "Sports",
+    "category": "Gaming",
     "source": "Google News",
-    "title": "Phoenix Suns vs New York Knicks. Live updates, NBA analysis - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVRtVHVzb25renotRUpMN3RNSC1FNGpla3BKZHFXQlAwNW96c0daVTJDSGIzaDcxYXp3MVMtc2R0bUd4TzFXbEdTMlI2U0tfX280dVFrNmx6ZXFzYXNGeFpBSWJndXRTM3FwR25sYmVYcFNOV2lWTjhvNjRkcndtbDJmYmpVUTQ?oc=5",
-    "published": "2027-01-01 01:01 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "Magic vs Pistons Preview: TV Info, Injury Reports and More - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRzVpaHJIN1B6VHNRdEcwMTNUbDRlOUFSVm9CdXc5U09Wdkx3cXBxcVRtNUpNeTlBVl9vaExDOEVwdTNPazlqVXhLUlo1bkxGQVhsTEVqXzRSYnUwMjRPTkYyV3piVm1yRjJ5S2hZdzFnNVFEbjJLOUFUN2pBcVh6bXNqWEVpbkE?oc=5",
-    "published": "2027-01-01 01:00 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "USC's Luke Wafle finishes with 1 tackle in 35-24 loss to Ole Miss in the Las Vegas Bowl after transfer portal reversal - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOU2k1RlNadVFNdS1taTFBXzhaM1kxV0ZPN2Z6eGhXN3JnRDJaTXo1bzhHcHFGbmo1YWNMQUY4UkI3UVIzZ2wwWkhNVFlZMFVHeVN3dlg4eDloX19BYk9uUWFicllIRk9FMWtCNV82T1dtbXA2a3JVal94VmUtczRKUVdUb2UwaDVaS1IxNC16dUxtazJ0NDVJOGVWbGEzNXB6dU1rbW1NU3N1MFlfREJMS2ZHQ1l0bFljaDVyb1lIcldacDVpdWRjWkE0cDN3ZkpfTm90QnNNc255d0RzTV9LYlNvSFVVdTgyMDRkZTZfX0VFQjlVX21GcDJiQnczaHNYdHEyZmN2NDRxUVBhdEszVEFBczNLYUNncVFPdl9kRlpyZw?oc=5",
-    "published": "2027-01-01 00:33 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "This is the cheapest country to visit from India in February - Condé Nast Traveller India",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3Fkd2g0OEJnY0Y2YXp6cHRPWDBNSV9JQmdrYklpaFFRWU5ib2ZxVnA0NFNMMWxEQWUtNExiMnhubEN4MDRLcVVCT3RVN1hBa0xqdmJ2VVBoUk44bTI4RDJtUm1BZ3Jad1o1TUx1VnBTLVlsTGRwUEhRWV8yLXBqUHRMR2Q3eDVWMTJBSFlsUQ?oc=5",
-    "published": "2027-01-01 00:30 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "IMD: 2026 warmest in 125 years, India's annual mean temperature 0.67°C above normal - Telegraph India",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT3MwOEFxeE51S0VxcU92VWhiajl2M1lZZmhMWXJDdHBGTTJlR1RxNHhqRFBBdDIxT0ZyTllfT3lYaEVrdU91MHdGS1RObWM2dkN4Rk9iemt0a1JWOWppVkxELVNnQ2tMbHhkWEFYWTllQ1pkTXUzRTk3OFNHUm9KZEJDNENobUpUX01va3hUbWl3c09wYWx6SVNuX1NIRXJCWUJSYmUtaXludkdTcFN2VWFIVGsyLVZIRVR0bU82R2pCZlVONVlRd2l5OFgxLWk1M2ZyUlpHSjnSAd4BQVVfeXFMT3VrVVZBS0xhcjB4WF9tTFJVY0JKb05pTHdFZHpteTBscXVrWlkzb2dMZVhCY3AzaVVYcVp1M0xCNjdURkxwd1pEa0hzNURUS3h3OVFySjJIelhuVHZ3NDZ1VnlwSG9zc3c0NC0xMnBZbVo0RDlMVVZJQ3VIMTdSeFY0bEpWaTJYQ3M2Z2RvRkFmOFVpVWc0ZU5tVExDMVJRdlVIeVJNa2NjM25haHV1d1pheDJFb3hxd0NBTzFmb21vZExOc0pnZWJ1d1NMbTFEb0ZIaWx3SFZfZGhnN0Vn?oc=5",
-    "published": "2027-01-01 00:02 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31 23:49 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0hJakI5MElkTTZYMzBkbkhob1VLSmV3OUlkSjg0Z0dlSk5VVU9PVWpNdTI5OEFfaHZzMm1ZanRYTXNGTnYzTHg3Y0VjN3hBN1E4bkV3cU4wR1l4S18zX2lHc1RSU1NyMTkyNVlLS05ud3BjTGd2V3NsR3JkUmdjRFRkV1RXakZpMlFfWU5JQQ?oc=5",
-    "published": "2026-12-31 23:17 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "The best, worst and weirdest of American sports in 2026 | US sports - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2FSV0Zqd2dScHAxYzBwR0w5VEc4aVBLZHZMcTNEdHdQU09zNTFJNlgzVVJ2Y3NtNXJCaWR6UjMweUFmOUV5cnJJT25IUXFoXzlHY3ZtZXFTZmRCdlhfWGpoNFZFdjQyVk5KdGFnMlhETWFHVWoxTTNmVWUyM1N1MkVDNnduSW92STdaaDFxNlNZWVVMTVE5cUY4SG5wYmdQ?oc=5",
-    "published": "2026-12-31 22:24 UTC"
+    "title": "The Video Games We Played the Most in 2026 - Polygon.com",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVDhEbDJOOURRc2NLR1J6Y09yM2U4T3lrNWZDYmdkNHAtRTVPTDNIYzkzbVVNUTl0WVJQSFZDVHBlcGkxVExEcV9wdGNYVXJMbWRUcjBBeEUwanhTZllpNlFLR2ZmZEtBem5j?oc=5",
+    "published": "2026-12-31 22:00 UTC"
   },
   {
     "category": "Gaming",
@@ -91,32 +119,11 @@
     "published": "2026-12-31 22:00 UTC"
   },
   {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "B/R 99: 99 Bold Predictions for the 2027 Year in Sports - Bleacher Report",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcC1nanZOYTZmcGd5ZnpmRGZhWlV1TnVWRE0zMTJvSnJzWHlHalAwYmdyQlFXVjhBTXdYSjJNbTh2QmVweEJBM1NVR0ctTkdOcUtwdEl5aWJSa096N3ZmWTAtS0lEd0tJU3Z2X01wdEhCUGtlU3FHb2RyelBCUWFlNjE3Rzd4RXJs?oc=5",
-    "published": "2026-12-31 21:57 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "Trump says US working to get stranded Americans out of Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31 21:46 UTC"
-  },
-  {
     "category": "World",
     "source": "BBC",
     "title": "'The toughest year for Cubans' - BBC reports from Havana",
     "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-31 21:09 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "These 5 states have declared emergencies over AI-driven cyberattacks - The Hill",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
-    "published": "2026-12-31 20:49 UTC"
   },
   {
     "category": "World",
@@ -140,20 +147,6 @@
     "published": "2026-12-31 18:33 UTC"
   },
   {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "Trump signs law targeting Chinese vehicle technology over US security fears - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1aU19kTXJfRnVyUXdJSGNTSjIyMjZqYTJ0R1ItRmhiZDh0dGNrcWpJSE00QlZ4YWlZc0xfNHRUT0g5Y2xGNGVnVzloUmgxNkVROTNFQndzbC1aaWRCYUhLaC1QZjVqSUNuZjhaZERjNlBLUU9Sb0Z2X0pHUXdNRjZiNFZNTzFSMTBnUV8td3l1a3JnTm01SzJVQU5TQ2JOVjRQaHVkcEo0YjUwSEhlT1hJWG9DSEhvTm1lY9IBwgFBVV95cUxOMzhvT1BzMGVWZ0V2NzZKVzJyYTdyczl1VkZjTm4wdmZFX2YwYXpMcWhTNUlFbnc2ck5OMlpBVXpKejdBNGw3RzJrYl91dFh6WVAxLXlpcDJUTFFhb2o3WTI4UXZEWEpiSHA4aS1fdkdvT1hmWVJQWU9wWHBzMjhTYWdmX1BwQWdVSkt6RXNscmp5b0o2cjAwTV9pTzdrZmRzdmpfVjYwYWpwSmZIemdxZ1pjbjFkWmpHOGRQOUZlTFpTQQ?oc=5",
-    "published": "2026-12-31 18:29 UTC"
-  },
-  {
-    "category": "World",
-    "source": "BBC",
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31 17:53 UTC"
-  },
-  {
     "category": "Sports",
     "source": "Google News",
     "title": "Falcons release James Pearce - NBC Sports",
@@ -161,32 +154,11 @@
     "published": "2026-12-31 17:47 UTC"
   },
   {
-    "category": "India",
-    "source": "Google News",
-    "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
-    "published": "2026-12-31 17:43 UTC"
-  },
-  {
     "category": "World",
     "source": "BBC",
     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
     "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-31 17:09 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time - Polygon.com",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTW9jeUFRMm5jNkdwZUVHODNINnB6Ry02SER3Z1pBX2VHSXdHYTZJR1k3QUlhVlk0WFdzZ3BCdzQ4X0s0ZmNIX1MtMjZlVUQ5dWZ2Wk8xV3MxbUZ2djhsb2Q5U0RSMTg0Q2JIcXlXUWYwMGlKVDBWRDR3V2dIUzNqTGVWNE42d240?oc=5",
-    "published": "2026-12-31 16:13 UTC"
-  },
-  {
-    "category": "Technology",
-    "source": "Google News",
-    "title": "Marvell Technology vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027? - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVBEYVFySGsyWHdCMXd2SHlVS2lDcVRDbnMyVE8ybWMxVE1POEdGbUUybWRVUEdPX1BFakdnOUFpbzdfb3VSdy1TVEg3Q3l6Y2dxb0VuZTM3TEZVb3luNXllTzh0MnFUdEJ4Snd0NlIwMDNBejZ1VnhnYTRaYzZ1dXZJcU9NX05xeHZTZE5ya1VxT3prNTBscW5NdkZHMGh1MDFLSEt1VFR4Z00wSzlPTjNROUx6U1NuME5GY01XN3Z5V3M?oc=5",
-    "published": "2026-12-31 14:42 UTC"
   },
   {
     "category": "Sports",
@@ -203,32 +175,11 @@
     "published": "2026-12-31 14:13 UTC"
   },
   {
-    "category": "India",
-    "source": "Google News",
-    "title": "IMD warns of severe cold wave across northwest India, fresh snowfall from Jan 2 - Rediff.com",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNWpBTGthWVlLRUQ0b0VaSElnVmdlY2NwZHpsUTRMVi1JN3FON3I0Q0U1ZTRVSTM5NkZ2THpDbFZ2UGpSalFFWVphbFZPSHZyTnpJNEx6S0xLTUNLNHppeXZGa1Ryc2pyR1pWUklaN1VTMVN4d3VrVm8zTmpJTUJXZXpoTVpLUWE0WGp4NnlyUml4M1NocUU3bF93cjNScWE3UXJtUGFVM0hNMGFtUlhkS1B2TjhJY1NwME1yRkpvUlhYcHI0OHNCVk9zbmc3M0hNOXBaNnI3Ull0emlQNUgtNFNOZmJFWDk0UHZyTmtBN2dTb1FB?oc=5",
-    "published": "2026-12-31 14:02 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "3 Enchanting Games You May Have Missed in 2026 - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UY0JlSlZtTWFPU1V2dFBRVVYwZmY3cnRRRWk2WUx3dXhpSDRwaFk5dzJscV9QblRlV1hjbDV0WWt3VkxqSm13cnNvODBTNkVCdlBhNENHLWJIdDd4RmpZTmZiZjhSMWYtclhzZE5yVEZyc0E?oc=5",
-    "published": "2026-12-31 12:57 UTC"
-  },
-  {
     "category": "World",
     "source": "BBC",
     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-31 12:33 UTC"
-  },
-  {
-    "category": "Sports",
-    "source": "Google News",
-    "title": "This Week in Sports Trivia: Dec. 31, 2026 - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3ZBSFYtUkFyQU9UTXYwSjQydVRPOF9JOW0yaWE3bXFyWl9GMGYwXzhIdmd6dXQ4VWg3THl6NlFNa0JPMVI1SGEyaEc0T01yQS1xcDVyVmN1c29Hd3VhMG9zUy1hbnlYaFlOLXFGTGtKRmdBT1VlVy1SX1Q2TGtWdjN0NF9mM3ZZdjA0T09OX3BzbUh5N0tIQUFqWG8?oc=5",
-    "published": "2026-12-31 12:00 UTC"
   },
   {
     "category": "Technology",
@@ -238,53 +189,32 @@
     "published": "2026-12-31 12:00 UTC"
   },
   {
-    "category": "World",
-    "source": "BBC",
-    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31 11:08 UTC"
+    "category": "Sports",
+    "source": "Google News",
+    "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkZ3Um9DeUdROVZLS0ZadzJHMnZ0WF9xMWZOWFhYM0VRbC1TeWRCSkZqc0tPWWx5S182S2NpSmd5bG42aW9UZmpCZ0V0TGM4eG5wMVhWRUdPTjJiem4xUEY0Tlk1VzlLTGRSSFFiLWgxRk1yN1YxbjZDLUg1Y0FwVHNyZThzb1FWWG5YYzA1SExfUjVBa0kwa3l2Qm4wbWt6ZGRj?oc=5",
+    "published": "2026-12-31 10:00 UTC"
   },
   {
-    "category": "World",
-    "source": "BBC",
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31 07:20 UTC"
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Sports quiz of 2026: How much do you remember from this year? - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96XzZNV0tNdVZ3WkltYU5qVllQSDA1WHoxcThFbEtuQW9yZWtNZDVZdmtJeUJFUmNlb1JMVER2TjNPcjEzTEpKWlJxVHBEYUtZS3d6N1FlQzlnVGZQ?oc=5",
+    "published": "2026-12-31 09:00 UTC"
   },
   {
     "category": "Technology",
     "source": "Google News",
-    "title": "It’s time to give maverick climate technologies a chance - Financial Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTFoa1pjUUZNZDhBb3ZWX2tJWTNoMk9ZWTdrc3hfXzJwVk5DaU1qR0I4T28xQVBwenliYnVLdVlqaFM3LUNKOFdJUThpOEtIeE1WU1hCT0VsSVljYk5GSEpIa3BoQVgyZlZPTVRJWWNraWEyNFRQRzFyRC1KUU0wcVZvWHo?oc=5",
-    "published": "2026-12-31 05:00 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "India’s Central Bank Flags Concerns Over Rising Household Debt - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmlhc2F4aWNldkdQa1NXUzhMSWM3dy1ZRlNnems4eW9ndFgxR1FEcS1zcDFKR011d0M3M0ZCVmJLc2M4VWZuQ1dFRUdGU3ZvR0c3ZUxZYS1tYjliSEIyZGdYdWJjTzhnaEpjeWFFLUJFRFA4Ykh4aXJhMEd2dXUyOXk5cHhWZ2dnY3VIUHp4YmJJRW04akliNHFxOVhwaW5Pd1NMWWpIV2YxQ3FWRFR2aW1iOA?oc=5",
-    "published": "2026-12-31 04:22 UTC"
+    "title": "When technology outpaces human control [Humanity in Tech] - The Korea Herald",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRdGtITGhHSGVyTEtTOHBUck5yWXN6SHRKZE95NkxwcUwyZTIwZEd3algxLTdCN01BRERYcUJoWjJqbDNhZmZvS2JTeHRpdXZVclJnbG5yTQ?oc=5",
+    "published": "2026-12-31 04:44 UTC"
   },
   {
     "category": "Gaming",
     "source": "Google News",
-    "title": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World - MMORPG.com",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzVaSnVpY2V6Q01Nb212ckJlUWE3c2dCR2ZVUVhMcVFxaXFsQTBjcXo3eXpZLUVHV3ZTMVlObmxnMVZpcTRJcWxCdzF0UkRVY0xoSTNaMzZMUm5mTC1JcDNsZHhBQ2RSdFpvRGl2TVppd2pRRVN3TDN2VkJ4a2NIckhMSEZUUHhHUUxpY1ZVdUNvMHNnV3RVaXc5a19LRm55LXp1QThGSmNaM1dFLUhXOFN2UmlDeDVlbGFPVktXWE5RLXN5c2hN?oc=5",
-    "published": "2026-12-30 21:00 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES - Engadget",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2NrYVM4b3RYYkN6blRSR0t4MDc0NUpvOHZBVEMtaFY3SWM2QTE2cjB1Q1BiT192YnEyTzVmcFRzN2psV2doemEtSW92S0NXcXlWalhtbk40dU9oQWIwOHh2WWNzaHZFQWFNUFBNM3dOamw0dUQ4YkNncnUyZlN4YlBOQVB2dUZFVm9SZElqNUxpYnNMRVE?oc=5",
-    "published": "2026-12-30 20:13 UTC"
-  },
-  {
-    "category": "Gaming",
-    "source": "Google News",
-    "title": "Rebekah Valentine’s Top 10 Games Of 2026 - Kotaku",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FNGJoYWwxSTJkYUVuWVltUWQ1Z25hZ2FxcklzUTVybnJTYTVOanJ0M1hNRExNcG4wNFd4a1ZHb2swRFljcnZrQjhxWDBsaUJDSmFPY1U0eGZPQVBIS3kxRDIyYnRndnNGQVl5a1NDaU5HRjN3Qnl2Tw?oc=5",
-    "published": "2026-12-30 17:00 UTC"
+    "title": "AJ Minotti's Top 10 Games of 2026 - Giant Bomb",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdUZwLTNzZDdCdXVMeGY2UF82bGxNTVZxSUVOZlViUTdLVzhQam5UZjNUdlZpWG9xc01STjRVcVVvYl9JNFlsTzBQYVNNRWVHcnVIVTNWdVRPVUZ0QnJrNzRqT2VoVFgwcWpMeXBGdHI?oc=5",
+    "published": "2026-12-30 20:00 UTC"
   },
   {
     "category": "Gaming",
@@ -292,6 +222,13 @@
     "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDhKZC1fSkNTVGVGWTJRX1EwQzItZi1UZmRBOGNSR1AxeVFRUVFXQ2M2ak5vcXlCTU14SnA3bE1YT1gtUlZSamNkcnBhNXdsUnViLWtBYVVsNDNQbGd2MWtIVkptU3F6X01nTGlrS0ZXa0pGbks4SWczTVRDX2JxbEp1eThlam5CZ2dVU1AtRzFkMG8?oc=5",
     "published": "2026-12-30 16:50 UTC"
+  },
+  {
+    "category": "Gaming",
+    "source": "Google News",
+    "title": "PlayStation Plus confirms first four free games of 2027 in January line-up - GAMINGbible",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS2tkYXFqRlUxNndYV1dwa29nMTBhTnhOMWNFY09CeEJTdl9LVzk0eVdRUFh1STFtbHRNa1c5SVlvSFZzYVpNTGFXQ3VjaWQ0SHpJYkltWGFuYXhyZUJIQ2ZlbF9acmpXT1A1dTFKVXluM0Y5RFdYWjh6Mk01RXZJdHI4QXQtZ2lGNWJRMlVDVm8tZHlDYm5OZWFfR3lZenVKSDNUakxuSjEzbmFwZ3lEZ2JQcENSZVlZbUF3bEVVbG4wUDN2cGhDQlltWGxRUQ?oc=5",
+    "published": "2026-12-30 16:34 UTC"
   },
   {
     "category": "Gaming",
@@ -315,20 +252,6 @@
     "published": "2026-12-30 11:50 UTC"
   },
   {
-    "category": "India",
-    "source": "Google News",
-    "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5",
-    "published": "2026-12-30 11:09 UTC"
-  },
-  {
-    "category": "India",
-    "source": "Google News",
-    "title": "Modi’s party may struggle to hold India’s most populous state - The Economist",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWm1OUFlJNjlIMXdPdnppZlNPNVh4MWZZd25HMzNPd25va3dIRV9vYzhyWGhXajBSRGowUnZDSTZIb3BqQ0pDd0dGU2NOTlFHaDk4R1d5VklfMHZnUzNLNnk0M1lOeU9CZGowWG0zaTl3NEdHQmtpVHJxOHVIRmZVZ1FNR3RNSDhvMkVTZTBnZXVhYjI5bmJ1WVJqM3l5Z0hpd19V?oc=5",
-    "published": "2026-12-30 09:15 UTC"
-  },
-  {
     "category": "Gaming",
     "source": "Google News",
     "title": "2027 video games: Resident Evil and Fable among ones to watch - BBC",
@@ -336,17 +259,24 @@
     "published": "2026-12-30 02:56 UTC"
   },
   {
-    "category": "Sports",
+    "category": "Gaming",
     "source": "Google News",
-    "title": "Sports in 2026: What we learned from a year of urgency - Yahoo Sports",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNy1vdV9oTTRSU19qSDgtcUlOOVlWMUUzT2RUTEdqeXdBZHBIN2htaVdqMUZjMUlsQjVfMHRWVVhwTlU3NUNOZW5scVZFV040Qnd1TW5JaTdORmNfcHBoU3p6TmdmNjJXdTU5QzdCWU95dm1fNks4SFlTU2VVb01LQWZCUU1MbkZIYzk2VW10QnVyczhnSVduNXJDV3Eyb25tMFBJ?oc=5",
-    "published": "2026-12-28 22:44 UTC"
+    "title": "The 10 most anticipated video games of 2027 - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmdabW4wdjQ3eGl1aDAyM0JBaWMxREFLQ2VidFFsaTZoOUsyUkx5U0RYeWpoVGpzeTJWZGpYVzVPYTlnNFVINnRjR0t4QmRoSUxSTFlueHlKNTZ1bnFVNENqTEVjV3dXSExvWHNMNHB3NkpDWGdBQ2VNWlVBZExkWnY1dloxTVg0TmdzUGtYeVY4b1E?oc=5",
+    "published": "2026-12-28 16:16 UTC"
   },
   {
     "category": "Technology",
     "source": "Google News",
     "title": "How 6G technology could end privacy as we know it - POLITICO.eu",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeThrS0o0ZDRZSTJjZHFnVmlzRW90djNuZXYybTE0eThkTjUwZTVBb3c5dTY4TkhDQ1ZZT1Q0MWZJb19DeERacVpzNXMydWNvV1hSMU1NSlI0TERGWS1TbVZfel9kQWFxQzQwQ2VWQ25FaXNBbkVocHNQMW9rMzlrbkc1d0hoU3k3QlE?oc=5",
-    "published": "2026-12-24 12:39 UTC"
+    "published": "2026-12-24 08:00 UTC"
+  },
+  {
+    "category": "Sports",
+    "source": "Google News",
+    "title": "Why The Falcons Grew 59% In Value In 2026 — More Than Any Other Major U.S. Sports Team - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRG52TGttbWIydkJaZU56Umg0S2ZJY2VrYVhmcUprMnNlTmxVWlVTd3hCZEx1NkRaNk82cGtfV2JRZW5heWQ5QXdiXzdHTWVTdXlwek5kaS1ISlh4N25BcWR4YUpDWDk1ZjJydTd1RmxiQ0xMTmtJeldTYkhjVmRUZW5MTVpPSndSc18xaGlHZWE0NzRYdTh4cjhWMW5wM3ZJa0N5TlRuTVVISGJMUlpnaEhuS1JRcXM5V3gxWk5mNUpYbWk0NFBEdE04SzlGdw?oc=5",
+    "published": "2026-12-23 08:00 UTC"
   }
 ]
